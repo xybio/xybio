@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there 👋
+My name is **Xi Yibo**. With four years of experience as a **Senior Bioinformatics Engineer** at a research institute, I’m currently a **Ph.D. candidate in Medical Informatics**, focusing on **bioinformatics** and **artificial intelligence**.
 
-<!--
-**xybio/xybio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔬 Research Interests  
+- 🧬 **High-throughput sequencing** data analysis  
+- 🔁 **Gene regulatory network modeling**  
+- 🧠 **Virtual cell simulation** and computational system biology  
+- 🧪 Translational applications in **precision medicine**, especially for **rare and complex hematological diseases**
 
-Here are some ideas to get you started:
+### 💡 Mission  
+Bridging advanced computational methods with real-world medical challenges—developing intelligent platforms that bring actionable insights to the clinic.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech & Tools  
+- Languages: `Python`, `R`, `Shell`, `C++`
+- Tools: `Snakemake` · `Nextflow` · `Docker` · `Conda` · `Git` · `Slurm` · `Python/R-based pipelines`
+- Domains: `Whole Genome Sequencing (WGS)` · `Transcriptomics (bulk & single-cell RNA-seq)` · `Variant Calling & Annotation` · `Gene Regulatory Network Inference` · `Multi-omics Integration` · `Virtual Cell Simulation`
