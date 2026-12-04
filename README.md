@@ -1,16 +1,23 @@
-### Hi there 👋
-My name is **Xi Yibo**. With four years of experience as a **Senior Bioinformatics Engineer** at a research institute, I’m currently a **Ph.D. candidate in Medical Informatics**, focusing on **bioinformatics** and **artificial intelligence**.
+### Hi, I'm Yibo Xi 👋
 
-### 🔬 Research Interests  
-- 🧬 **High-throughput sequencing** data analysis  
-- 🔁 **Gene regulatory network modeling**  
-- 🧠 **Virtual cell simulation** and computational system biology  
-- 🧪 Translational applications in **precision medicine**, especially for **rare and complex hematological diseases**
+Ph.D. candidate in **Medical Informatics**, formerly a senior bioinformatics engineer.
+I build **AI agents for medicine** and work toward the **AI Virtual Cell**.
 
-### 💡 Mission  
-Bridging advanced computational methods with real-world medical challenges—developing intelligent platforms that bring actionable insights to the clinic.
+### / SlashSci — More Sides of Science
 
-### 🛠️ Tech & Tools  
-- Languages: `Python`, `R`, `Shell`, `C++`
-- Tools: `Snakemake` · `Nextflow` · `Docker` · `Conda` · `Git` · `Slurm` · `Python/R-based pipelines`
-- Domains: `Whole Genome Sequencing (WGS)` · `Transcriptomics (bulk & single-cell RNA-seq)` · `Variant Calling & Annotation` · `Gene Regulatory Network Inference` · `Multi-omics Integration` · `Virtual Cell Simulation`
+A series of AI-native tools for scientists, **from reading papers to running research**.
+
+- **[SlashSci Library](https://github.com/SlashSci/slashsci-library)** — literature management rebuilt for the AI era:
+  block-level papers, immersive translation, anchored notes, local-first, built-in MCP for agents. *(beta)*
+- More tools in the series coming soon → **[slashsci.com](https://slashsci.com)**
+
+### 🔬 Research
+- 🤖 Medical AI agents and agentic research workflows
+- 🧠 Virtual cell modeling · gene regulatory networks
+- 🧬 Multi-omics (WGS, bulk & single-cell RNA-seq) for precision medicine, especially hematological diseases
+
+### 🛠️ Stack
+`Python` · `R` · `TypeScript` · `Shell` — `Snakemake` / `Nextflow pipelines`, `LLM agents` & `MCP`
+
+### 📫 Elsewhere
+[slashsci.com](https://slashsci.com) · [xybio.info](https://xybio.info) · X: [@xybioinfo](https://x.com/xybioinfo) · [linkedin](https://www.linkedin.com/in/xybio/)
