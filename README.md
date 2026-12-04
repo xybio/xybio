@@ -20,4 +20,9 @@ A series of AI-native tools for scientists, **from reading papers to running res
 `Python` · `R` · `TypeScript` · `Shell` — `Snakemake` / `Nextflow pipelines`, `LLM agents` & `MCP`
 
 ### 📫 Elsewhere
-[slashsci.com](https://slashsci.com) · [xybio.info](https://xybio.info) · X: [@xybioinfo](https://x.com/xybioinfo) · [linkedin](https://www.linkedin.com/in/xybio/)
+<p>
+  <a href="https://slashsci.com"><img src="https://img.shields.io/badge/SlashSci-slashsci.com-111111?style=for-the-badge&logo=safari&logoColor=white" alt="SlashSci"></a>
+  <a href="https://xybio.info"><img src="https://img.shields.io/badge/Blog-xybio.info-4A90E2?style=for-the-badge&logo=hugo&logoColor=white" alt="Blog"></a>
+  <a href="[[https://x.com/your_handle](https://x.com/xybioinfo)](https://x.com/xybioinfo)"><img src="https://img.shields.io/badge/X-@your_handle-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="[[https://www.linkedin.com/in/your_linkedin](https://www.linkedin.com/in/xybio/)](https://www.linkedin.com/in/xybio/)"><img src="https://img.shields.io/badge/LinkedIn-Yibo_Xi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
